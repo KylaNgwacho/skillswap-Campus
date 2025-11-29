@@ -1,0 +1,95 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #F5EDE2;          /* Cream background */
+    color: #3B2F2F;                 /* Coffee text */
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+header {
+    background: #5A3E2B;            /* Dark Brown navbar */
+    padding: 1.5rem 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+h1, h2, h3, h4 {
+    color: #3B2F2F;
+    margin-bottom: 15px;
+}
+
+nav a {
+    color: #F5EDE2;
+    margin: 0 18px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1em;
+    transition: color 0.3s;
+}
+nav a:hover { color: #D7C1A3; }
+
+.card {
+    background: #D7C1A3;            /* Light Tan cards */
+    padding: 25px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+    box-shadow: 0 6px 15px rgba(90,62,43,0.15);
+    transition: transform 0.2s;
+}
+.card:hover { transform: translateY(-5px); }
+
+.btn {
+    background: #3B2F2F;            /* Coffee buttons */
+    color: #F5EDE2;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s;
+}
+.btn:hover {
+    background: #2A201C;
+    transform: scale(1.05);
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0 20px 0;
+    background: #FFFFFF;
+    border: 2px solid #D7C1A3;
+    border-radius: 10px;
+    font-size: 1em;
+    color: #3B2F2F;
+}
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: #5A3E2B;
+    box-shadow: 0 0 0 3px rgba(90,62,43,0.1);
+}
+
+/* Profile picture */
+.profile-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #5A3E2B;
+}
+
+/* Small fixes */
+a { color: #5A3E2B; }
+a:hover { color: #3B2F2F; }
